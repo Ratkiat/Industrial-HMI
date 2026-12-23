@@ -1,0 +1,9 @@
+History/
+Backup/
+__Previews/
+Project Logs*/
+Project Outputs*/
+*.SchDocPreview
+*.PcbDocPreview
+*.log
+*.bak
